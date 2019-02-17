@@ -15,6 +15,7 @@ Make sure you are in your home directory
 * ```pip install Flask-Migrate```
 * ```pip install flask_login```
 * ```pip install Flask-SQLAlchemy```
+* ```pip install shortuuid```[Git Repo](https://github.com/skorokithakis/shortuuid)
 * Download the application files from the repo and put them into newFolderName
 
 ## Application Configuration
