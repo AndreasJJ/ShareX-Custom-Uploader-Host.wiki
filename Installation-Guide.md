@@ -60,8 +60,16 @@ server {
     }
 }
 ```
-
 * ```sudo ln -s /etc/nginx/sites-available/newFolderName /etc/nginx/sites-enabled```
+
+## Setting Nginx unpload limit
+* Nano /etc/nginx/nginx.conf
+```
+http {
+    ...
+    client_max_body_size 200M;
+}    
+```
 * ```sudo nginx -t``` to check for syntax errors
 * ```sudo systemctl restart nginx```
 * ```sudo ufw allow 'Nginx Full'```
