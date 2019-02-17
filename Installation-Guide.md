@@ -1,7 +1,5 @@
-# Installation Guide
+# Server Setup
 
-## Server Setup
+# Application Installation
 
-## Application Installation
-
-## Application Configuration
+# Application Configuration
